@@ -1,0 +1,4 @@
+TOKEN = '8328652219:AAHu6FMMaapPW0JyHJR4sHMlOQeLfwiRIIY'
+
+WEATHER_API_KEY = '6fb1ec36eba62135c2b990be8b2584d9'      # Ваш ключ от OpenWeatherMa
+
